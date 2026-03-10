@@ -35,8 +35,8 @@ class _LoginPageState extends State<LoginPage> {
       return;
     }
 
-    // Validasi: 3 digit terakhir NIM (123230230 → "230")
-    if (password == '230') {
+    // Validasi: username "joy", password 3 digit terakhir NIM (123230230 → "230")
+    if (username == 'joy' && password == '230') {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(content: Text('Login berhasil')),
       );
